@@ -1,0 +1,5 @@
+artifacts/pipeline/runs/*.json
+artifacts/audit.jsonl
+data/*.csv
+data/notes/*.md
+.env
